@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets — never commit real keys (only .env.example templates are allowed)
+.env
+*.env
+!.env.example
+
+# Local scratch / student work folders
+my-work/
+
+# OS
+.DS_Store
+Thumbs.db
